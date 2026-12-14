@@ -11,3 +11,4 @@ One-page static website for GitHub Pages.
 Upload `index.html` and the `assets` folder to the root of your public repository. In Settings > Pages, select Deploy from a branch, `main`, `/ (root)`. Preview at `https://YOUR-USERNAME.github.io/bardwell-advisory/`.
 
 Additional images: assets/founder-brian-bardwell.jpg and assets/proadvisor-gold.png.
+
