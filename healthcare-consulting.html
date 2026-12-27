@@ -109,32 +109,17 @@ html{scroll-padding-top:125px}
 .healthcare-page .healthcare-background > div:first-child { padding-top: 0; }
 .healthcare-page .healthcare-background h3 { margin-bottom: 9px; font-size: 1.65rem; }
 .healthcare-page .healthcare-background p { margin: 0; }
-.healthcare-page .consultation-panel { background: var(--navy); color: #fff; text-align: center; padding: 46px 36px; border-radius: 3px; }
-.healthcare-page .consultation-panel h2 { color: #fff; max-width: 990px; margin: 0 auto 18px; }
-.healthcare-page .consultation-panel p { color: #fff; max-width: 830px; margin: 0 auto; font-size: 20px; }
-.healthcare-page .consultation-panel .actions { justify-content: center; margin: 24px 0 0; }
-.healthcare-page .consultation-panel .consultation-note { color: var(--blue); font-size: 16px; margin-top: 20px; }
-.healthcare-page .consultation-panel a:focus-visible { outline-color: var(--blue); }
-.healthcare-page .healthcare-direct-contact { background: var(--pale); border-radius: 3px; text-align: center; padding: 26px 24px; margin-top: 18px; }
-.healthcare-page .healthcare-direct-contact h3 { margin-bottom: 10px; }
-.healthcare-page .direct-links { display: flex; flex-wrap: wrap; gap: 10px 30px; justify-content: center; align-items: center; }
-.healthcare-page .direct-links a { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; color: var(--navy); text-underline-offset: 4px; overflow-wrap: anywhere; }
+.healthcare-page .healthcare-consultation .contact-block { max-width: 870px; overflow-wrap: anywhere; }
 @media (max-width: 800px) {
   .healthcare-page .healthcare-three { grid-template-columns: 1fr; }
   .healthcare-page .healthcare-section { padding: 56px 0; }
   .healthcare-page .healthcare-hero { padding: 48px 0 55px; }
   .healthcare-page .healthcare-service { grid-template-columns: 1fr; gap: 8px; }
-  .healthcare-page .consultation-panel { padding: 34px 24px; }
 }
 @media (max-width: 480px) {
   .healthcare-page .healthcare-hero h1 { font-size: clamp(2.6rem, 10.2vw, 3.2rem); }
   .healthcare-page .healthcare-card, .healthcare-page .problem { padding: 21px; }
   .healthcare-page .healthcare-services-list { padding: 4px 20px; }
-  .healthcare-page .consultation-panel { padding: 30px 18px; }
-  .healthcare-page .consultation-panel p { font-size: 18px; }
-  .healthcare-page .consultation-panel .consultation-note { font-size: 15px; }
-  .healthcare-page .healthcare-direct-contact { padding: 22px 15px; }
-  .healthcare-page .direct-links { flex-direction: column; gap: 2px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .healthcare-page, html:has(.healthcare-page) { scroll-behavior: auto; }
@@ -235,19 +220,15 @@ html{scroll-padding-top:125px}
 
   <section class="healthcare-section healthcare-consultation" id="contact-healthcare" aria-labelledby="healthcare-consultation-heading">
     <div class="wrap">
-      <div class="consultation-panel">
-        <h2 id="healthcare-consultation-heading">Let's Talk About Your Healthcare Performance Challenges.</h2>
-        <p>Whether you're addressing a specific operational challenge, pursuing performance improvement, or planning a transformation initiative, let's discuss your priorities and how Bardwell Advisory can help.</p>
-        <div class="actions"><a class="consultation-cta" href="https://forms.cloud.microsoft/r/BnnfwAzwyY" target="_blank" rel="noopener noreferrer" aria-label="Request a Consultation (opens in a new tab)">Request a Consultation</a></div>
-        <p class="consultation-note">Engagements are tailored to your organization's needs, priorities, and scope of support.</p>
-      </div>
-      <div class="healthcare-direct-contact">
+      <h2 id="healthcare-consultation-heading">Let's Talk About Your Healthcare Performance Challenges.</h2>
+      <p class="section-lead">Whether you're addressing a specific operational challenge, pursuing performance improvement, or planning a transformation initiative, let's discuss your priorities and how Bardwell Advisory can help.</p>
+      <p class="section-lead">Engagements are tailored to your organization's needs, priorities, and scope of support.</p>
+      <div class="actions"><a class="consultation-cta" href="https://forms.cloud.microsoft/r/BnnfwAzwyY" target="_blank" rel="noopener noreferrer" aria-label="Request a Consultation (opens in a new tab)">Request a Consultation</a></div>
+      <div class="contact-block">
         <h3>Prefer to contact us directly?</h3>
-        <div class="direct-links">
-          <a href="mailto:info@bardwelladvisory.com">info@bardwelladvisory.com</a>
-          <a href="tel:+12254893605">(225) 489-3605</a>
-          <a href="https://www.linkedin.com/in/brianbardwell/" rel="noopener noreferrer" target="_blank">Connect with Brian on LinkedIn</a>
-        </div>
+        <p><strong>Email:</strong> <a href="mailto:info@bardwelladvisory.com">info@bardwelladvisory.com</a></p>
+        <p><strong>Phone:</strong> <a href="tel:+12254893605">(225) 489-3605</a></p>
+        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/brianbardwell/" rel="noopener noreferrer" target="_blank">Connect with Brian on LinkedIn</a></p>
       </div>
     </div>
   </section>
